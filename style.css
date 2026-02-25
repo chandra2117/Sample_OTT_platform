@@ -1,0 +1,248 @@
+body{
+    background-color: black;
+}
+.header-section, .header-section-1{
+    display: flex;
+    gap: 20px;
+}
+.header-section-1{
+    margin-left: 180px;
+}
+.header{
+    display: flex;
+    gap: 40px;
+    color: white;
+}
+.header-sec{
+    margin-top: 40px;
+}
+.image-1{
+    width: 550px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.side-bar{
+    color: white;
+    padding: 150px 20px 190px 0px;
+    height: 50%;
+    position: fixed;
+}
+li{
+    margin: 0;
+    list-style-type: none;
+    padding: 10px 20px 10px 20px;
+    margin: 20px;
+    cursor: pointer;
+}
+li:hover{
+    margin: 20px;
+    background-color: rgba(255, 166, 0, 0.755);
+    border-radius: 8px;
+    padding: 10px 20px 10px 20px;
+}
+.serial-sec{
+    margin-left: 200px;
+    margin-top: 20px;
+    position: relative;
+}
+.image-2{
+    width: 100%;
+}
+.serial-info{
+    position: absolute;
+    left: 45px;
+    bottom: 100px;
+}
+.serial-con{
+    color: rgb(255, 145, 0);
+    font-size: 40px;
+    font-weight: bold;
+}
+.serial-cont{
+    color: yellow;
+    font-size: 20px;
+    font-weight: bold;
+}
+.serial-content{
+    color: white;
+    font-size: 18px;
+}
+.btn{
+    display: flex;
+    gap: 20px;
+}
+.watch-btn{
+    padding: 15px 80px 15px 80px;
+    font-size: 17px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(220, 45, 232);
+    color: white;
+    cursor: pointer;
+}
+.watch-btn:hover{
+    padding: 15px 80px 15px 80px;
+    font-size: 17px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(179, 0, 255);
+    color: white;
+    transition: background-color 0.5s ease-in-out;
+}
+.add-btn{
+    padding: 15px 20px;
+    font-size: 19px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(59, 59, 59);
+    color: white;
+    cursor: pointer;
+}
+.add-btn:hover{
+    padding: 15px 20px;
+    font-size: 19px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(21, 21, 21);
+    color: white;
+    transition: background-color 0.5s ease-in-out;
+}
+.try-btn{
+    padding: 15px 30px;
+    background-color: rgb(52, 52, 52);
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    color: white;
+    cursor: pointer;
+}
+.try-btn:hover{
+    padding: 15px 30px;
+    background-color: rgb(41, 41, 41);
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    color: white;
+    transition: background-color 0.7s ease-in-out;
+}
+.burger-sen{
+    font-size: 19px;
+    color: rgb(172, 255, 227);
+}
+.burger-sent{
+    font-size: 17px;
+}
+.lat-rel{
+    margin-top: 40px;
+    color: white;
+    margin-left: 200px;
+}
+.movies {
+    display: flex;
+    gap: 15px;
+    margin-left: 200px;
+    flex-wrap: wrap;
+}
+
+.movies-list {
+    position: relative;
+    width: 200px;
+    overflow: hidden;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.movie-image {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.4s ease;
+}
+.movie-con {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0.4), transparent);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+.movie-con:hover{
+    background: rgba(0,0,0,0.8);
+}
+.movie-btn {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.watch-btn-1 {
+    padding: 8px 12px;
+    border: none;
+    background-color: rgb(220, 45, 232);
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.add-btn-1 {
+    padding: 8px 12px;
+    border: none;
+    background-color: rgb(59, 59, 59);
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.movies-list:hover .movie-image {
+    transform: scale(1.1);
+}
+
+.movies-list:hover .movie-con {
+    opacity: 1;
+}
+.movie-con{
+    display: block;
+    padding: 80px 10px 60px 5px;
+    color: white;
+}
+/* Mobile */
+@media (max-width: 600px) {
+    .movies {
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    .movies-list {
+        width: 90%;
+    }
+
+    .side-bar {
+        display: none;
+    }
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 900px) {
+    .movies-list {
+        width: 45%;
+    }
+}
+
+/* Laptop */
+@media (min-width: 901px) and (max-width: 1200px) {
+    .movies-list {
+        width: 30%;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1201px) {
+    .movies-list {
+        width: 200px;
+    }
+}
